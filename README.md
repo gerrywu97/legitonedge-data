@@ -1,5 +1,7 @@
 # LegitOnEdge — measurement data
 
+[![DOI](https://zenodo.org/badge/1284655282.svg)](https://zenodo.org/badge/latestdoi/1284655282)
+
 Raw measurements and analysis outputs for **"LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices"** (submitted to IEEE Transactions on Reliability).
 
 LegitOnEdge characterizes the on-device reliability of five instruction-tuned LLMs on two edge tiers, an NVIDIA Jetson Orin Nano and an NVIDIA DGX Spark, across mathematics, reasoning, single-call tool use, and multi-step tool use, in a five-minute mega-quick screen and a full standard run.

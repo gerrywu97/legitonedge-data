@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "LegitOnEdge: measurement data"
+message: "If you use this dataset, please cite it using these metadata."
+type: dataset
+version: 1.0.0
+date-released: "2026-06-29"
+license: CC-BY-4.0
+repository-code: "https://github.com/gerrywu97/legitonedge-data"
+abstract: >-
+  Raw measurements and analysis outputs for the LegitOnEdge reliability
+  benchmark: five instruction-tuned large language models on an NVIDIA
+  Jetson Orin Nano and a DGX Spark, across mathematics, reasoning,
+  single-call tool use, and multi-step tool use.
+authors:
+  - family-names: Wu
+    given-names: Jiajun
+  - family-names: Xu
+    given-names: Yuanzhuo
+  - family-names: Zhou
+    given-names: Jiayu
+  - family-names: Niu
+    given-names: Xiaoguang
+  - family-names: Leung
+    given-names: Henry
+  - family-names: Drew
+    given-names: Steve
