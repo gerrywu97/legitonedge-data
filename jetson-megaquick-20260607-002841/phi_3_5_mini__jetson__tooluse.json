@@ -1,0 +1,50 @@
+{
+  "@context": "https://legit-edge.example/v1",
+  "cell_id": "phi_3_5_mini|jetson|tooluse|megaquick|MAXN",
+  "mode": "megaquick",
+  "thermal": "MAXN",
+  "capability": 0.0,
+  "energy_gpu_domain_j": 3015.0868093864933,
+  "metrics": {
+    "latency": {
+      "p50": 18.585482750087976,
+      "p95": 29.679242300102487,
+      "p99": 30.33908270006068
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": 0.0625763649169483
+    },
+    "energy_per_correct": {
+      "j_per_correct": Infinity,
+      "j_per_attempt": 370.671727462702
+    }
+  },
+  "ci_95": {
+    "latency": {
+      "p50": [
+        16.277392900083214,
+        20.915435400092974
+      ],
+      "p95": [
+        29.389444760093465,
+        30.009162500081583
+      ],
+      "p99": [
+        29.401335992114618,
+        30.4050667400565
+      ]
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": [
+        0.019580009348810993,
+        0.09659878725164994
+      ]
+    },
+    "energy_per_correct": {}
+  },
+  "n": {
+    "latency": 16,
+    "throughput_stability": 16,
+    "energy_per_correct": 16
+  }
+}

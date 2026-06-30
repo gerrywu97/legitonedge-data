@@ -1,0 +1,27 @@
+# Jetson Orin Nano — MAXN idle power baseline (2026-06-07)
+# Captured before the Phase 2 Jetson campaign (2.6/2.7) for the R15 / P1-C
+# overhead-subtracted "dynamic energy" analysis (Table IV).
+#
+# Regime: nvpmodel -m 2 (MAXN_SUPER) + jetson_clocks pinned. CPU cores @ 1728 MHz (max).
+# Box idle (no LEGIT-Edge workload running). GR3D_FREQ 0% (GPU idle).
+#
+# Idle averages over ~10 s (from the tegrastats running-avg column):
+#   VDD_IN          ~ 6000 mW   (whole board)
+#   VDD_CPU_GPU_CV  ~ 1568 mW   (compute / GPU-domain rail -> the R15 idle baseline)
+#   VDD_SOC         ~ 2398 mW   (SoC / mem / IO)
+#   GPU temp        ~ 46.5 C
+#
+# Dynamic compute energy per cell (R15) = integral of (VDD_CPU_GPU_CV - 1568mW) dt.
+# NOTE: VDD_CPU_GPU_CV is the COMBINED CPU+GPU compute rail (the Orin Nano INA3221
+# cannot isolate GPU alone); this is the narrowest compute-domain rail available and
+# the honest Jetson analog to Spark's nvidia-smi GPU-domain power.draw.
+#
+# Raw tegrastats sample (MAXN, idle):
+06-07-2026 00:19:11 ... VDD_IN 6049mW/6049mW VDD_CPU_GPU_CV 1600mW/1600mW VDD_SOC 2363mW/2363mW
+06-07-2026 00:19:13 ... VDD_IN 6009mW/6049mW VDD_CPU_GPU_CV 1560mW/1587mW VDD_SOC 2403mW/2389mW
+06-07-2026 00:19:15 ... VDD_IN 6009mW/6033mW VDD_CPU_GPU_CV 1560mW/1576mW VDD_SOC 2400mW/2393mW
+06-07-2026 00:19:17 ... VDD_IN 5929mW/6009mW VDD_CPU_GPU_CV 1560mW/1571mW VDD_SOC 2403mW/2396mW
+06-07-2026 00:19:20 ... VDD_IN 5969mW/5997mW VDD_CPU_GPU_CV 1560mW/1568mW VDD_SOC 2403mW/2398mW
+#
+# nvpmodel -q: NV Power Mode: MAXN_SUPER (2)
+# cpu governor: schedutil (but jetson_clocks pins min=max -> cores held at 1728 MHz)

@@ -1,0 +1,14 @@
+﻿=== date_utc ===
+2026-05-31T07:05:27Z
+=== boot/uptime ===
+         system boot  2026-05-29 18:26
+ 01:05:27 up 1 day,  6:38,  0 users,  load average: 0.18, 0.84, 0.63
+=== nvpmodel ===
+NV Power Mode: MAXN_SUPER
+2
+=== cpu0_cur_freq ===
+1728000
+=== ollama ===
+ollama version is 0.9.6
+NAME                           ID              SIZE      PROCESSOR          UNTIL              
+llama3.1:8b-instruct-q4_K_M    46e0c10c039e    6.5 GB    11%/89% CPU/GPU    3 minutes from now    

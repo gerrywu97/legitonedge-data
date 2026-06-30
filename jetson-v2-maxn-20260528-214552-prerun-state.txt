@@ -1,0 +1,28 @@
+2026-05-29T03:45:53Z
+==== uptime ====
+ 21:45:53 up 8 days, 10:45,  0 users,  load average: 0.07, 0.04, 0.01
+==== boot ====
+         system boot  2026-05-20 10:56
+==== nvpmodel -q ====
+NV Power Mode: MAXN_SUPER
+2
+==== /var/lib/nvpmodel/status ====
+pmode:0002
+==== CPU clocks (sysfs governor + freq) ====
+cpu0 gov=schedutil min=1728000 cur=1728000 max=1728000
+cpu1 gov=schedutil min=1728000 cur=1728000 max=1728000
+cpu2 gov=schedutil min=1728000 cur=1728000 max=1728000
+cpu3 gov=schedutil min=1728000 cur=1728000 max=1728000
+cpu4 gov=schedutil min=1728000 cur=1728000 max=1728000
+cpu5 gov=schedutil min=1728000 cur=1728000 max=1728000
+==== ollama ====
+active
+ollama version is 0.9.6
+NAME                                ID              SIZE      MODIFIED      
+phi3.5:3.8b-mini-instruct-q4_K_M    570961596984    2.4 GB    13 days ago      
+qwen2.5:7b-instruct-q4_K_M          845dbda0ea48    4.7 GB    13 days ago      
+llama3.1:8b-instruct-q4_K_M         46e0c10c039e    4.9 GB    13 days ago      
+zephyr:7b                           bbe38b81adec    4.1 GB    5 months ago     
+bge-m3:latest                       790764642607    1.2 GB    10 months ago    
+phi3:3.8b                           4f2222927938    2.2 GB    10 months ago    
+==== tegrastats 3s sample ====

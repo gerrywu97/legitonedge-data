@@ -1,0 +1,23 @@
+# Jetson Orin Nano — naturally-throttled regime pre-run state + idle baseline (2026-06-08)
+# Entered via REBOOT (clears the jetson_clocks pin) for Task 2.8 (standard throttled).
+# nvpmodel STILL mode 2 (MAXN_SUPER) -- it sticks across reboot; jetson_clocks is NOT
+# re-pinned, so governor=schedutil and DVFS scales clocks 729-1728 MHz under load+thermal
+# pressure (spec §6 "naturally-throttled steady-state"). Box was idle (0 users) before reboot.
+#
+# Regime confirmation (post-reboot, settled, box idle):
+#   nvpmodel -q  : NV Power Mode: MAXN_SUPER (2)   <- sticks
+#   cpu governor : schedutil                        <- DVFS active
+#   idle clocks  : all cores @ 729 MHz (DVFS low end; NOT pinned at 1728 = jetson_clocks cleared)
+#   ollama       : active (systemd auto-started)
+#   RAM          : ~821 MB used (reboot cleared the prior ~7.3 GB cache -> no memory pressure)
+#
+# Throttled idle averages over ~10 s (for the throttled dynamic-energy figure):
+#   VDD_IN          ~ 4216 mW   (vs MAXN idle ~6000 mW)
+#   VDD_CPU_GPU_CV  ~  568 mW   (compute/GPU-domain throttled idle; vs MAXN idle ~1568 mW)
+#   VDD_SOC         ~ 1494 mW
+#   GPU temp        ~ 49 C
+#
+# Raw tegrastats (throttled, idle, @729 MHz):
+06-08 00:45:38  VDD_IN 4541mW/4541mW  VDD_CPU_GPU_CV 763mW/763mW  VDD_SOC 1527mW/1527mW
+06-08 00:45:43  VDD_IN 4193mW/4261mW  VDD_CPU_GPU_CV 564mW/590mW  VDD_SOC 1491mW/1496mW
+06-08 00:45:47  VDD_IN 4159mW/4216mW  VDD_CPU_GPU_CV 524mW/568mW  VDD_SOC 1491mW/1494mW

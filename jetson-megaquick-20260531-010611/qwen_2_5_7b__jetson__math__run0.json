@@ -1,0 +1,49 @@
+{
+  "@context": "https://legit-edge.example/v1",
+  "cell_id": "qwen_2_5_7b|jetson|math|megaquick|MAXN",
+  "mode": "megaquick",
+  "thermal": "MAXN",
+  "capability": 0.0,
+  "metrics": {
+    "latency": {
+      "p50": 23.640702600125223,
+      "p95": 61.38098020013419,
+      "p99": 83.6826649999246
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": 0.5662068834681998
+    },
+    "energy_per_correct": {
+      "j_per_correct": Infinity,
+      "j_per_attempt": 583.0891037156663
+    }
+  },
+  "ci_95": {
+    "latency": {
+      "p50": [
+        22.0856581000844,
+        27.2745870500803
+      ],
+      "p95": [
+        38.852877629955756,
+        68.36553668990959
+      ],
+      "p99": [
+        42.03473424595548,
+        85.0795762978797
+      ]
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": [
+        0.3419749726248147,
+        0.795969519359403
+      ]
+    },
+    "energy_per_correct": {}
+  },
+  "n": {
+    "latency": 17,
+    "throughput_stability": 17,
+    "energy_per_correct": 17
+  }
+}

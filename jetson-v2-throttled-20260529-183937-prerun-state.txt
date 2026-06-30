@@ -1,0 +1,19 @@
+2026-05-30T00:39:39Z
+==== uptime (should be fresh) ====
+ 18:39:39 up 12 min,  0 users,  load average: 0.02, 0.08, 0.11
+==== boot ====
+         system boot  2026-05-29 18:26
+==== nvpmodel -q (should still be MAXN_SUPER mode 2) ====
+NV Power Mode: MAXN_SUPER
+2
+pmode:0002
+==== CPU clocks (jetson_clocks pin should be GONE; governor managing) ====
+cpu0 gov=schedutil min=729600 cur=1728000 max=1728000
+cpu1 gov=schedutil min=729600 cur=1344000 max=1728000
+cpu2 gov=schedutil min=729600 cur=1420800 max=1728000
+cpu3 gov=schedutil min=729600 cur=1728000 max=1728000
+cpu4 gov=schedutil min=729600 cur=1651200 max=1728000
+cpu5 gov=schedutil min=729600 cur=1728000 max=1728000
+==== ollama ====
+active
+ollama version is 0.9.6

@@ -1,0 +1,13 @@
+# Jetson throttled regime POST-RUN state (2026-06-08, after Task 2.8 standard throttled)
+# Confirms the naturally-throttled / DVFS regime HELD throughout the ~13 h run.
+#   nvpmodel -q : NV Power Mode: MAXN_SUPER (2)   <- unchanged across the run
+#   governor    : schedutil                        <- DVFS active
+#   clocks      : scaling 729-883 MHz post-run (DVFS, NOT pinned at 1728) <- regime held
+#   uptime      : 20:02, 0 users (NO mid-run reboot since the throttled-entry reboot ~00:43)
+#   post-run GPU temp ~56 C (cooling)
+#
+# Per-instance peak SoC temp is recorded in the run traces (temperature_c field). The
+# interactive-text workload stays workload-bound: peak SoC temp remains well below the
+# ~83 C DVFS throttle point, so MAXN vs throttled are ~equivalent (capability + energy
+# nearly identical). The thermal / output-stability dimension is therefore operationally
+# inert -- a stronger 5-model in-regime null, consistent with the v2 finding.

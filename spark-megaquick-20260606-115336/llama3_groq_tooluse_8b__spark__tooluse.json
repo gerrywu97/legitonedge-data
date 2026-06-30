@@ -1,0 +1,49 @@
+{
+  "@context": "https://legit-edge.example/v1",
+  "cell_id": "llama3_groq_tooluse_8b|spark|tooluse|megaquick|MAXN",
+  "mode": "megaquick",
+  "thermal": "MAXN",
+  "capability": 0.0,
+  "metrics": {
+    "latency": {
+      "p50": 0.9661043499363586,
+      "p95": 1.5489212499232963,
+      "p99": 1.5621535299578682
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": 10.626001052041799
+    },
+    "energy_per_correct": {
+      "j_per_correct": Infinity,
+      "j_per_attempt": 41.18330984972909
+    }
+  },
+  "ci_95": {
+    "latency": {
+      "p50": [
+        0.9491424500010908,
+        0.9838330501224846
+      ],
+      "p95": [
+        1.0544955651741474,
+        1.5555373899405822
+      ],
+      "p99": [
+        1.090317833153531,
+        1.5634767579613253
+      ]
+    },
+    "throughput_stability": {
+      "slope_tps_per_min": [
+        0.5265056970500138,
+        18.913091312949444
+      ]
+    },
+    "energy_per_correct": {}
+  },
+  "n": {
+    "latency": 16,
+    "throughput_stability": 16,
+    "energy_per_correct": 16
+  }
+}

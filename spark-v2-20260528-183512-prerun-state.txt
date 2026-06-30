@@ -1,0 +1,25 @@
+2026-05-29T00:35:13Z
+==== uptime ====
+ 18:35:13 up 38 days, 23 min,  2 users,  load average: 0.09, 0.33, 0.22
+==== boot ====
+         system boot  2026-04-20 18:11
+==== nvidia-smi ====
+name, driver_version, temperature.gpu, power.draw [W], clocks.current.graphics [MHz], clocks.current.memory [MHz], memory.used [MiB], memory.total [MiB]
+NVIDIA GB10, 580.126.09, 47, 10.54 W, 2411 MHz, [N/A], [N/A], [N/A]
+==== ollama ====
+active
+ollama version is 0.21.0
+NAME                                                         ID              SIZE      MODIFIED     
+phi3.5:3.8b-mini-instruct-q4_K_M                             570961596984    2.4 GB    2 weeks ago     
+qwen2.5:7b-instruct-q4_K_M                                   845dbda0ea48    4.7 GB    2 weeks ago     
+llama3.1:8b-instruct-q4_K_M                                  46e0c10c039e    4.9 GB    2 weeks ago     
+fsec-instruct:latest                                         e7aafbdd5d2d    5.7 GB    2 weeks ago     
+hf.co/mradermacher/Foundation-Sec-8B-Instruct-GGUF:Q5_K_M    dd8ad0ffb094    5.7 GB    2 weeks ago     
+gemma4:e4b-64k                                               af36feaa127e    9.6 GB    5 weeks ago     
+gemma4:e4b                                                   c6eb396dbd59    9.6 GB    5 weeks ago     
+gemma4:31b-64k                                               1afcfad2e5b0    19 GB     5 weeks ago     
+gemma4:31b                                                   6316f0629137    19 GB     5 weeks ago     
+qwen3.5:122b-a10b-q4_K_M                                     8b9d11d807c5    81 GB     2 months ago    
+qwen3.5:35b                                                  3460ffeede54    23 GB     2 months ago    
+qwen3.5:122b                                                 8b9d11d807c5    81 GB     2 months ago    
+gpt-oss:120b                                                 a951a23b46a1    65 GB     2 months ago    

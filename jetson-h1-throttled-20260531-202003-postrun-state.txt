@@ -1,0 +1,15 @@
+﻿=== date_utc ===
+2026-06-01T02:20:03Z
+=== boot/uptime ===
+2026-05-31 15:26:13
+ 20:20:03 up  4:53,  0 users,  load average: 0.11, 0.13, 0.16
+=== nvpmodel ===
+NV Power Mode: MAXN_SUPER
+2
+=== cpu0 cpufreq ===
+scaling_min_freq=729600
+scaling_max_freq=1728000
+scaling_cur_freq=729600
+scaling_governor=schedutil
+=== ollama_http ===
+200
